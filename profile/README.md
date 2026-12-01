@@ -19,6 +19,7 @@ Vyndata is an independent security practice for teams that build with AI. We rev
 - Website: https://vyndata.net
 - Enquiries: hello@vyndata.net
 - Security reports: security@vyndata.net
+- LinkedIn: https://www.linkedin.com/company/vyndatahq
 
 **About the repositories here**
 
